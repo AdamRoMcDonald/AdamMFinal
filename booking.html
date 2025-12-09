@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pampered Pooches | Booking</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Pampered Pooches Home">
+        <div class="brand-mark">
+          <span class="brand-name">Pampered Pooches</span>
+          <span class="brand-tagline">Clean Pets. Good Owners.</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a class="active" href="booking.html">Booking</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="banner" role="img" aria-label="banner">
+    <img src="images/dog-banner.jpg" alt="dog lineup for banner">
+  </div>
+
+  <main class="site-main">
+    <div class="wrap">
+      <section class="card">
+        <h1>Contact us to book your appointment.</h1>
+
+        <form class="booking-form" action="#" method="post">
+          <div class="form-grid">
+            <fieldset>
+              <legend>Customer Information</legend>
+
+              <label for="firstName">First Name:</label>
+              <input id="firstName" name="firstName" type="text" required>
+
+              <label for="lastName">Last Name:</label>
+              <input id="lastName" name="lastName" type="text" required>
+
+              <label for="petName">Pet's Name:</label>
+              <input id="petName" name="petName" type="text" required>
+
+              <label for="email">Email:</label>
+              <input id="email" name="email" type="email" required>
+
+              <label for="phone">Phone:</label>
+              <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="(###) ###-####" required>
+
+              <label for="date">Date:</label>
+              <input id="date" name="date" type="date" required>
+            </fieldset>
+
+            <fieldset>
+              <legend>Service Request</legend>
+
+              <p class="field-label">I would like the following service:</p>
+              <div class="radio-group" role="radiogroup" aria-label="Grooming service">
+                <label><input type="radio" name="service" value="Basic Groom" required> Basic Groom</label>
+                <label><input type="radio" name="service" value="Full Groom"> Full Groom</label>
+                <label><input type="radio" name="service" value="Pampered Groom"> Pampered Groom</label>
+              </div>
+
+              <label for="groomer">Preferred Groomer</label>
+              <select id="groomer" name="groomer">
+                <option value="No preference">No preference</option>
+                <option value="Willow">Willow M</option>
+                <option value="Adam">Adam M</option>
+                <option value="Tommy">Tommy W</option>
+                <option value="Sahir">Sahir S</option>
+                <option value="Amelia">Amelia P</option>
+              </select>
+
+              <label for="notes">Special requests or instructions</label>
+              <textarea id="notes" name="notes" rows="6" placeholder="Allergies, temperament notes, style preferences..."></textarea>
+            </fieldset>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn" type="submit">Submit</button>
+          </div>
+        </form>
+      </section>
+
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© Copyright 2024. All Rights Reserved.</p>
+      <p><a href="mailto:adam.rowan.mcdonald@gmail.com">adam.rowan.mcdonald@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+</body>
+</html>
